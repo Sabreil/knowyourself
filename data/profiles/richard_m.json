@@ -1,0 +1,45 @@
+{
+  "user": "richard_m",
+  "assessments": {
+    "disc": {
+      "primary": "D",
+      "scores": {
+        "D": 82,
+        "I": 45,
+        "S": 30,
+        "C": 65
+      },
+      "communication_style": "direct, results-oriented, brief",
+      "prefers": [
+        "bullet points",
+        "bottom-line first",
+        "data-backed recommendations"
+      ],
+      "avoids": [
+        "small talk",
+        "lengthy explanations without action",
+        "indecisive recommendations"
+      ]
+    },
+    "big_five": {
+      "openness": 78,
+      "conscientiousness": 85,
+      "extraversion": 55,
+      "agreeableness": 42,
+      "neuroticism": 30
+    },
+    "motivators": {
+      "primary": "achievement",
+      "secondary": "autonomy",
+      "scores": {
+        "achievement": 91,
+        "autonomy": 87,
+        "recognition": 62,
+        "purpose": 74,
+        "security": 38
+      }
+    }
+  },
+  "ai_brief": "Richard communicates directly and values efficiency. Lead with the bottom line, use evidence, and offer clear decisions with tradeoffs. He is strongly driven by achievement and autonomy, so emphasize momentum and ownership. Under stress he can disengage from slower conversations; re-engage with concise action steps and outcomes.",
+  "last_updated": "2026-02-21T00:00:00Z"
+}
